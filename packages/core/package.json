@@ -60,7 +60,7 @@
     "cross-spawn": "catalog:",
     "effect": "catalog:",
     "gitlab-ai-provider": "6.7.0",
-    "glob": "13.0.5",
+    "glob": "14.0.6",
     "google-auth-library": "10.5.0",
     "immer": "11.1.4",
     "mime-types": "3.0.2",
